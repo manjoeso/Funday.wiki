@@ -1,3 +1,4 @@
 Welcome to the fullstack_project wiki!
 
 - [MVP List](https://github.com/manjoeso/fullstack_project/wiki/MVP-List)
+- [Schema]()
