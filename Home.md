@@ -1,4 +1,3 @@
 Welcome to the fullstack_project wiki!
 
-* https://github.com/manjoeso/fullstack_project/wiki/MVP-List
- link to new page called MVP list
+- [MVP List](https://github.com/manjoeso/fullstack_project/wiki/MVP-List)
