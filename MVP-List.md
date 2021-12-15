@@ -9,17 +9,15 @@ Doneday is a clone of Monday.com - a project management application that allows 
 - Users will not have access to the main site functionality without signing in, there will be no public view
 ### 3. Create New Workspace (3 days)
 - Users are able to create a "Workspace" where they can add projects
-- Inside workspace, users will be able to create "Projects" 
-- Inside projects, users will be able to add "Tasks"
 - Hideable sidebar with animation
 ### 4. Update Workspace (3 days)
 - Users are able to add team members to tasks
-- Users are able to add or modify task status, and deadline
+- Task and project CRUD actions
 - Users are able to update the color scheme of each workspace
 ### 5. Search (2 days)
 - Users are able to search tasks
 - Able to filter by person, or task name 
 ### 6. Invite New Members (2 days)
 - Users are able to invite new members to join their team
-- Invites are sent via e-mail, e-mail sends a link to sign-up page
+- Custom code generated that a user can use to join a Workspace
 ### 7. Production README (0.5 days)
