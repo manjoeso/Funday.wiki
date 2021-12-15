@@ -14,6 +14,7 @@ Doneday is a clone of Monday.com - a task management application that allows tea
 ### 4. Update Workspace (2 days)
 - Users are able to add team members to tasks
 - Users are able to add or modify task status, and deadline
+- Users are able to update the color scheme of each workspace
 ### 5. Search (3 days)
 - Users are able to search tasks
 - Able to filter by person, or task name 
