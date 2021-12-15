@@ -1,5 +1,3 @@
-MVP LIST ITEMS
-
 Doneday is a clone of Monday.com - a task management application that allows teams to keep track of projects, split projects into task lists, assign tasks to specific team members, assign due dates to tasks, and update the status of each individual task. 
 
 ### 1. Hosting on Heroku (0.5 days)
