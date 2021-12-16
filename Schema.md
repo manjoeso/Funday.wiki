@@ -37,8 +37,8 @@
 | `created_at`      | datetime  | not null                          |
 | `updated_at`      | datetime  | not null                          |
 
-+ index on `author_id`
-+ index on `parent_meow_id`
++ index on `board_id`
++ index on `task_id`
 
 ## `tasks`
 | column name       | data type | details                           |
