@@ -55,4 +55,5 @@
 + index on `project_id`
 + index on `taskee_id`
 + `taskee_id` references `users`
+- Question, for 'status', there will be 3 options - "Done", "Working on it" and "Stuck", how do I convey this here?
 
