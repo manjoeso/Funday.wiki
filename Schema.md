@@ -14,7 +14,6 @@
 // ask, username vs. email? both? 
 
 + index on `username, unique: true`
-+ index on `name`
 + index on `session_token, unique: true`
 
 ## `boards`
