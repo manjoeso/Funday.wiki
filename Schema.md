@@ -14,17 +14,17 @@
 + index on `username, unique: true`
 + index on `session_token, unique: true`
 
-## `boards`
+## `workspaces`
 | column name       | data type | details                           |
 |:------------------|:---------:|:----------------------------------|
 | `id`              | integer   | not null, primary key             |
 | `title`           | text      | not null, limit: 20               |
-| `project_id`      | integer   | not null, indexed, foreign key    |
+| `board_id`        | integer   | not null, indexed, foreign key    |
 | `created_at`      | datetime  | not null                          |
 | `updated_at`      | datetime  | not null                          |
 
-+ index on `project_id`
-+ `project_id` references `projects`
++ index on `board_id`
++ `board_id` references `projects`
 
 
 ## `projects`
@@ -63,6 +63,7 @@
 
 - joins table for tasks and users, since there is a "many to many" relationship between the two. A user can have many tasks,
 and a task can have many users.
+
 + index on `task_id`
 + `task_id` references `tasks`
 + index on `user_id`
