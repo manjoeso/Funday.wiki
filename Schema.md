@@ -34,7 +34,7 @@
 | `updated_at`      | datetime  | not null                          |
 
 + index on `board_id`
-+ `board_id` references `projects`
++ `board_id` references `boards`
 
 ## `boards`
 | column name       | data type | details                           |
