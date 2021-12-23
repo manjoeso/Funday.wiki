@@ -6,8 +6,9 @@
 - Each team - essentially a collection of users - will belong to a workspace. When someone invites someone else to join with a code, they will
  be put into the same workspace. 
 - Each workspace will have many boards, each board has projects, each projects have tasks.
-- Tasks will have a joins table with users. How should I structure the workspaces table? Is it okay to just have user_id under workspace? Or 
-- should I make a workspace_id on the user since a user will have one workspace? Sorry for the confusion, I re-shaped my MVPs after having worked on the schema the first time.
+- Tasks will have a joins table with users.
+- How should I structure the workspaces table? Is it okay to just have user_id under workspace? Or workspace_id under users?
+- Sorry for the confusion, I re-shaped my MVPs after having worked on the schema the first time.
  
 ## `users`
 | column name       | data type | details                               |
