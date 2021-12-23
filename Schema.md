@@ -1,8 +1,8 @@
 # Postgres Database Schema
 
-PLEASE READ 
+** PLEASE READ ** THESE COMMENTS ARE ONLY FOR CLARIFICATION
 
-- the flow will be Workspace > Boards > Projects > Tasks
+- The flow will be Workspace > Boards > Projects > Tasks
 - Each team - essentially a collection of users - will belong to a workspace. When someone invites someone else to join with a code, they will
 - be put into the same workspace. Each workspace will have many boards, each board has projects, each projects have tasks.
 - Tasks will have a joins table with users. How should I structure the workspaces table? Is it okay to just have user_id under workspace? Or 
