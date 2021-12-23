@@ -7,7 +7,7 @@
  be put into the same workspace. 
 - Each workspace will have many boards, each board has projects, each projects have tasks.
 - Tasks will have a joins table with users. How should I structure the workspaces table? Is it okay to just have user_id under workspace? Or 
-- should I make a separate joins table? Sorry for the confusion, I re-shaped my MVPs after having worked on the schema the first time.
+- should I make a workspace_id on the user since a user will have one workspace? Sorry for the confusion, I re-shaped my MVPs after having worked on the schema the first time.
  
 ## `users`
 | column name       | data type | details                               |
@@ -15,6 +15,7 @@
 | `id`              | integer   | not null, primary key                 |
 | `email   `        | string    | not null, indexed, unique             |
 | `name`            | string    | not null, limit: 20                   |
+| `workspace_id`    | integer   | not null, foreign key                |
 | `password_digest` | string    | not null                              |
 | `session_token`   | string    | not null, indexed, unique             |
 | `created_at`      | datetime  | not null                              |
@@ -34,6 +35,17 @@
 + index on `board_id`
 + `board_id` references `projects`
 
+## `boards`
+| column name       | data type | details                           |
+|:------------------|:---------:|:----------------------------------|
+| `id`              | integer   | not null, primary key             |
+| `title`           | text      | not null, limit: 20               |
+| `project_id`      | integer   | not null, indexed, foreign key    |
+| `created_at`      | datetime  | not null                          |
+| `updated_at`      | datetime  | not null                          |
+
++ index on `project_id`
++ `project_id` references `boards`
 
 ## `projects`
 | column name       | data type | details                           |
