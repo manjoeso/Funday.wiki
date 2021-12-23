@@ -41,12 +41,12 @@
 |:------------------|:---------:|:----------------------------------|
 | `id`              | integer   | not null, primary key             |
 | `title`           | text      | not null, limit: 20               |
-| `project_id`      | integer   | not null, indexed, foreign key    |
+| `workspace_id`    | integer   | not null, indexed, foreign key    |
 | `created_at`      | datetime  | not null                          |
 | `updated_at`      | datetime  | not null                          |
 
-+ index on `project_id`
-+ `project_id` references `boards`
++ index on `workspace_id`
++ `workspace_id` references `workspaces`
 
 ## `projects`
 | column name       | data type | details                           |
