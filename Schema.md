@@ -1,6 +1,6 @@
 # Postgres Database Schema
 
-** PLEASE READ ** THESE COMMENTS ARE ONLY FOR CLARIFICATION
+## ** PLEASE READ ** THESE COMMENTS ARE ONLY FOR CLARIFICATION
 
 - The flow will be Workspace > Boards > Projects > Tasks
 - Each team - essentially a collection of users - will belong to a workspace. When someone invites someone else to join with a code, they will
