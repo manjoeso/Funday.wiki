@@ -11,7 +11,7 @@ Would this just be adding a POST route on the workspaces to add a user? Please c
 
 ### `users`
 - `POST /api/users` - sign up a new user, returns current user information (the new user)
-- `GET /api/workspaces/:workspace_id/users` - returns all users affiliated with a workspace
+- `GET /api/users/:workspace_id/users` - returns all users affiliated with a workspace
 - `PATCH /api/users/:id` - edit a user (only when id is current user)
 
 ### `session`
