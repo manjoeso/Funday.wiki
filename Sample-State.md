@@ -29,4 +29,3 @@
         login: ["OOPS something went wrong"],
     }
 }
-}
