@@ -27,6 +27,7 @@
 | column name       | data type | details                           |
 |:------------------|:---------:|:----------------------------------|
 | `id`              | integer   | not null, primary key             |
+| `title`           | string    | not null    
 | `board_id`        | integer   | not null, indexed, foreign key    |
 | `user_id`         | integer   | not null, indexed, foreign key    |
 | `created_at`      | datetime  | not null                          |
@@ -36,6 +37,7 @@
 + `board_id` references `boards`
 + index on `user_id`
 + `user_id` references `users`
++ need default string for `title`, which can be modified later on
 
 ## `boards`
 | column name       | data type | details                           |
