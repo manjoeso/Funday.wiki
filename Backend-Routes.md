@@ -30,7 +30,7 @@
 - `DELETE /api/projects/:id` - deletes a reply
 
 ### `tasks`
-- `GET /api/users/:user_id/likes` - returns meow information and some user information of the liked meows for the 'likes' tab of the user profile page
+- `GET /api/users/:user_id/tasks` - returns meow information and some user information of the liked meows for the 'likes' tab of the user profile page
 - `POST /api/tasks` - creates a new task
 - `PATCH /api/tasks/:id` - edits a particular task and returns the task's new information
 - `DELETE /api/tasks/:id` - Removes a task from a project
