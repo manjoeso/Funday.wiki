@@ -28,13 +28,11 @@
 |:------------------|:---------:|:----------------------------------|
 | `id`              | integer   | not null, primary key             |
 | `title`           | string    | not null    
-| `user_id`         | integer   | not null, indexed, foreign key    |
 | `created_at`      | datetime  | not null                          |
 | `updated_at`      | datetime  | not null                          |
 
-+ index on `user_id`
-+ `user_id` references `users`
 + need default string for `title`, which can be modified later on
+
 
 ## `boards`
 | column name       | data type | details                           |
@@ -90,3 +88,13 @@ and a task can have many users.
 + index on `user_id`
 + `user_id` references `users`
 
+## `users_workspaces`
+
+| column name       | data type | details                           |
+|:------------------|:---------:|:----------------------------------|
+| `id`              | integer   | not null, primary key             |
+| `workspace_id`    | integer   | not null, indexed, foreign key    |
+| `user_id`         | integer   | not null, indexed, foreign key    |
+
+- joins table for workspaces and users, since there is a "many to many" relationship. A user can have many workspaces, and a workspace can 
+have many users
