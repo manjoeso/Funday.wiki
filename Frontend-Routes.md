@@ -7,5 +7,9 @@
 
 ## If logged in: 
 
-* `/home` 
+* `/home`
+    * TaskForm
+    * TasksIndex
+        *TasksIndexItem
 ## Modals
+
