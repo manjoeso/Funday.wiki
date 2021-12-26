@@ -1,30 +1,30 @@
-        {
-            entities: {
-                users: {
+    {
+        entities: {
+            users: {
         
 
-                },
-                boards: {
-
-                },
-                projects: {
-
-                },
-                tasks: {
-
-                }
             },
-            users_tasks: {
+            boards: {
 
             },
-            ui: {
-                loading: false,
-                modal: 'signup' // false is no modal is open
+            projects: {
+
             },
-            session: {
-                currentUserId:
+            tasks: {
+
             }
-            errors: {
-                login: ["OOPS something went wrong"],
-            }
+        },
+        users_tasks: {
+
+        },
+        ui: {
+            loading: false,
+            modal: 'signup' // false is no modal is open
+        },
+        session: {
+            currentUserId:
         }
+        errors: {
+            login: ["OOPS something went wrong"],
+        }
+    }
