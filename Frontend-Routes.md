@@ -10,6 +10,6 @@
 * `/home`
     * TaskForm
     * TasksIndex
-        *TasksIndexItem
+        * TasksIndexItem
 ## Modals
 
