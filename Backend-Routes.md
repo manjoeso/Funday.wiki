@@ -1,5 +1,8 @@
 # Backend Routes
 
+David - one question: Given that a "workspace" is basically a team that a user "belongs_to", what is the best way to "add" a user to the team?
+Would this just be adding a POST route on the workspaces to add a user? Please clarify since i'm not certain how to handle this. Thank you!
+
 ## HTML
 
 - `GET /` `StaticPagesController#root`
