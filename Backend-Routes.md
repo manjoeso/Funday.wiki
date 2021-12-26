@@ -8,7 +8,7 @@
 
 ### `users`
 - `POST /api/users` - sign up a new user, returns current user information (the new user)
-- `GET /api/boards/:board_id/users` - returns all users affiliated with a board
+- `GET /api/workspaces/:workspace_id/users` - returns all users affiliated with a workspace
 - `PATCH /api/users/:id` - edit a user (only when id is current user)
 
 ### `session`
