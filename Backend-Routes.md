@@ -15,22 +15,28 @@
 - `POST /api/session` - log in - returns current user information
 - `DELETE api/session` - log out
 
+### `workspaces`
+- `GET /api/users/:workspace_id/workspaces` - returns all workspaces affiliated with a user (current user)
+- `POST /api/workspaces` - creates a new workspace (this will happen only once per workspace/team). Everything flows down from here.
+- `PATCH /api/workspaces/:workspace_id` - edits a particular workspace, returns that workspace's new information
+- `DELETE /api/workspace/:id` - deletes a workspace, deletes it's subsequent boards, projects and tasks
+
 ### `boards`
-- `GET /api/users/:id/boards` - returns all boards affiliated with a user (current user)
-- `GET /api/boards/:id` - returns the information for a single board's page, including its title and project(s)
+- `GET /api/boards/:board_id` - returns the information for a single board
+- `GET /api/boards/:board_id/projects` - returns all projects associated with a board
 - `POST /api/boards` - creates a new board
-- `PATCH /api/board/:id` - edits a particular board, returns that board's new information
-- `DELETE /api/board/:id` - deletes a board, and deletes it's projects, and project's tasks
+- `PATCH /api/board/:board_id` - edits a board, returns that board's new information
+- `DELETE /api/boards/:board_id` - deletes a board, and deletes it's subsequent projects, and tasks
 
 ### `projects`
-- `GET /api/project/:id` - returns the information for a single project, including its title and tasks
+- `GET /api/projects/:project_id` - returns the information for a single project, including its title and tasks
+- `GET /api/projects/:project_id/tasks` - returns tasks for a given project id
 - `POST /api/projects` - creates a new project
-- `POST /api/tasks/:task_id/projects` - returns all associated tasks given a project id
-- `PATCH /api/projects/:id` - edits a particular reply and returns the reply's new information
-- `DELETE /api/projects/:id` - deletes a reply
+- `PATCH /api/projects/:project_id` - edits a particular reply and returns the reply's new information
+- `DELETE /api/projects/:project_id` - deletes a project and it's subsequent tasks
 
 ### `tasks`
-- `GET /api/users/:user_id/tasks` - returns meow information and some user information of the liked meows for the 'likes' tab of the user profile page
+- `GET /api/tasks/:task_id` - returns the information for a single task
 - `POST /api/tasks` - creates a new task
 - `PATCH /api/tasks/:id` - edits a particular task and returns the task's new information
 - `DELETE /api/tasks/:id` - Removes a task from a project
