@@ -1,4 +1,4 @@
-{
+    {
         entities: {
             users: {
                 // user with id 1 will be the current user
