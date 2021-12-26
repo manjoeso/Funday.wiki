@@ -1,6 +1,7 @@
 {
     entities: {
         users: {
+ 
 
         },
         boards: {
