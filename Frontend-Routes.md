@@ -10,7 +10,7 @@
         * `LoginHeader`
         * `JoinPrompt`
 * `/login`
-        * `LoginForm`
+    * `LoginForm`
 ## If logged in: 
 
 * `/` (exact)
