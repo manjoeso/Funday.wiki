@@ -1,4 +1,5 @@
 {
+   {
     entities: {
         users: {
  
@@ -27,4 +28,5 @@
     errors: {
         login: ["OOPS something went wrong"],
     }
+}
 }
