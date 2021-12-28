@@ -1,7 +1,10 @@
 ## Organization for Frontend Components:
 * Root 
     * App
-        * NavSideBar
+        * `NavSideBar`
+            * `CurrentUserWorkspace`
+        * [ Main Component ]
+
 ## If not logged in:
 * `/`
     * `SplashContent`
@@ -28,10 +31,13 @@
     * `TaskForm`
     * `TaskIndex`
          * `TaskIndexItem`
+* `/tasks/:taskId -->There will be an option to add people to a task, add a status, and due date. Does that go here?
+    * `TaskBanner` 
+
 * `/home`
-    * `TaskForm`
-    * `TasksIndex`
-        * `TasksIndexItem`
+    * Redirects to `/home`
 
 ## Modals
+* signup
+* settings
 
