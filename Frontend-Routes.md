@@ -18,7 +18,7 @@
     * Redirects to `/home`
 
 * `/workspaces/:workspaceid`
-    * `WorkspaceTitle`
+    * `WorkspaceBanner`
     * `BoardForm` (option to add a board for the workspace)
     * `BoardIndex`
         * `BoardIndexItem`
@@ -36,8 +36,9 @@
          * `TaskIndexItem`
 
 * `/home`
-    * TaskForm
-    * TasksIndex
-        * TasksIndexItem
+    * `TaskForm`
+    * `TasksIndex`
+        * `TasksIndexItem`
+
 ## Modals
 
