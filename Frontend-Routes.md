@@ -26,7 +26,7 @@
     * `ProjectForm` (option to add a project)
     * `ProjectIndex`
         * `ProjetIndexItem`
-* `/projects/:projectId
+* `/projects/:projectId`
     * `ProjectBanner` (Displays project title)
     * `TaskForm`
     * `TaskIndex`
