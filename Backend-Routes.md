@@ -19,8 +19,8 @@ Would this just be adding a POST route on the workspaces to add a user? Please c
 - `DELETE api/session` - log out
 
 ### `workspaces`
-- `GET /api/workspaces/:workspace` - returns all associated information with a workspace
-- `GET /api/workspaces/` - returns all workspaces and associated information
+- `GET /api/workspaces/:id` - returns all associated information with a workspace
+- `GET /api/workspaces` - returns all workspaces and associated information
 - `POST /api/workspaces` - creates a new workspace (this will happen only once per workspace/team). Needs to associate to current user.
 - `PATCH /api/workspaces/:id` - edits a particular workspace, returns that workspace's new information
 - `DELETE /api/workspace/:id` - deletes a workspace, deletes it's subsequent boards, projects and tasks
