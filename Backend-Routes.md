@@ -26,19 +26,19 @@ Would this just be adding a POST route on the workspaces to add a user? Please c
 - `DELETE /api/workspace/:id` - deletes a workspace, deletes it's subsequent boards, projects and tasks
 
 ### `boards`
-- `GET /api/boards/:board_id` - returns the information for a single board
+- `GET /api/boards/:id` - returns the information for a single board
 - `POST /api/boards` - creates a new board
-- `PATCH /api/board/:board_id` - edits a board, returns that board's new information
-- `DELETE /api/boards/:board_id` - deletes a board, and deletes it's subsequent projects, and tasks
+- `PATCH /api/board/:id` - edits a board, returns that board's new information
+- `DELETE /api/boards/:id` - deletes a board, and deletes it's subsequent projects, and tasks
 
 ### `projects`
-- `GET /api/projects/:project_id` - returns the information for a single project, including its title and tasks
+- `GET /api/projects/:id` - returns the information for a single project, including its title and tasks
 - `POST /api/projects` - creates a new project
-- `PATCH /api/projects/:project_id` - edits a particular reply and returns the reply's new information
-- `DELETE /api/projects/:project_id` - deletes a project and it's subsequent tasks
+- `PATCH /api/projects/:id` - edits a particular reply and returns the reply's new information
+- `DELETE /api/projects/:id` - deletes a project and it's subsequent tasks
 
 ### `tasks`
-- `GET /api/tasks/:task_id` - returns the information for a single task
+- `GET /api/tasks/:id` - returns the information for a single task
 - `POST /api/tasks` - creates a new task
 - `PATCH /api/tasks/:id` - edits a particular task and returns the task's new information
 - `DELETE /api/tasks/:id` - Removes a task from a project
