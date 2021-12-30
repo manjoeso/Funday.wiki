@@ -43,8 +43,9 @@ Would this just be adding a POST route on the workspaces to add a user? Please c
 - `PATCH /api/tasks/:id` - edits a particular task and returns the task's new information
 - `DELETE /api/tasks/:id` - Removes a task from a project
 
-### `users_workspace`
-
+### `users_workspaces`
+- `POST /api/users_workspaces` - adds a user to a workspace
+= `DELETE /api/users_workspaces/:id` - removes a user from a workspace
 
 ### `users_workspace`
 
