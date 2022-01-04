@@ -1,14 +1,5 @@
 # Postgres Database Schema
 
-## ** PLEASE READ ** THESE COMMENTS ARE ONLY FOR CLARIFICATION
-
-- The flow will be Workspace > Boards > Projects > Tasks
-- Each team - essentially a collection of users - will belong to a workspace. When someone invites someone else to join with a code, they will
- be put into the same workspace. 
-- Each workspace will have many boards, each board has projects, each projects have tasks.
-- Tasks will have a joins table with users.
-- Since a user could theoretically belong to multiple workspaces, I think workspace id should have user_id as a foreign key. Please let me know! 
- 
 ## `users`
 | column name       | data type | details                               |
 |:------------------|:---------:|:--------------------------------------|
