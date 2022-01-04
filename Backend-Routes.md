@@ -49,4 +49,4 @@ Would this just be adding a POST route on the workspaces to add a user? Please c
 
 ### `users_tasks`
 - `POST /api/users_tasks` - adds a user to a task
-= `DELETE /api/users_tasks/:id` - removes a user from a task
+- `DELETE /api/users_tasks/:id` - removes a user from a task
