@@ -1,7 +1,7 @@
 Welcome to the fullstack_project wiki!
 
-- [MVP List](https://github.com/manjoeso/fullstack_project/wiki/MVP-List)
-- [Schema](https://github.com/manjoeso/fullstack_project/wiki/Schema)
+- [MVP List](https://github.com/ShuaLaik/Landmarked/wiki/MVP-List)
+- [Schema](https://github.com/ShuaLaik/Landmarked/wiki/Schema)
 - [Backend Routes](https://github.com/manjoeso/fullstack_project/wiki/Backend-Routes)
 - [Sample State](https://github.com/manjoeso/fullstack_project/wiki/Sample-State)
-- [Frontend Routes](https://github.com/manjoeso/fullstack_project/wiki/Frontend-Routes)
+- [Frontend Routes](https://github.com/ShuaLaik/Landmarked/wiki/Frontend-Routes)
